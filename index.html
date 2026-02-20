@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" type="x-icon" href="logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Steven</title>
+    <style>
+        /* Basic styling for the navigation bar */
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100%; /* Ensure the body takes up full height */
+        }
+
+        .navbar {
+            background-color: #ffffff;
+            overflow: hidden;
+            position: fixed; /* Fix the navbar at the top */
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            white-space: nowrap; /* Prevent wrapping of text */
+        }
+
+        .navbar a {
+            float: left;
+            display: block;
+            color: #000000;
+            text-align: center;
+            padding: 25px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 21px;
+        }
+
+        .navbar a:hover {
+            background-color: #ffffff;
+            color: #FF3C00;
+        }
+
+        .navbar .company-name {
+            font-weight: bold;
+            font-size: 35px;
+            color: #FF3C00;
+        }
+
+        .navbar .company-name:hover {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .iframe-container {
+            position: absolute;
+            top: 90px; /* Height of the navbar */
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 1; /* Ensure it's behind the text */
+        }
+
+        iframe {
+            width: 100%;
+            height: calc(100vh - 90px); /* Full viewport height minus navbar height */
+            border: none;
+        }
+
+        .overlay-text {
+            position: absolute;
+            top: 40%;
+            left: 5%;
+            transform: translateY(-50%);
+            z-index: 2; /* Ensure it's on top of the iframe */
+            color: #000000;
+            font-size: 36px;
+            line-height: 2.0;
+        }
+
+        .overlay-text h1 {
+            margin: 0;
+            line-height: 1.3;
+        }
+
+        .overlay-text h1 span.orange {
+            color: #FF3C00;
+        }
+
+        .rotating-text {
+            display: inline-block;
+            color: #FF3C00;
+        }
+
+        .tech-text {
+            position: absolute;
+            top: 75%;
+            right: 5%;
+            transform: translateY(-50%);
+            z-index: 2;
+            color: #000000;
+            font-size: 40px;
+            line-height: 1.5;
+            text-align: right;
+            max-width: 30%;
+        }
+
+        .tech-text span.orange {
+            color: #FF3C00;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar .company-name {
+                display: none; /* Hide site name on mobile */
+            }
+
+            .navbar a {
+                font-size: calc(12px + 1vw); /* Adjust font size for navbar items */
+                padding: 35px 15px; /* Adjust padding */
+            }
+
+            .overlay-text {
+                font-size: calc(16px + 2vw);
+                top: 25%; /* Responsive text size */
+            }
+
+            
+
+            .tech-text {
+                font-size: calc(14px + 3vw);
+                top: 35%; /* Responsive text size */
+            }
+
+            .iframe-container{
+                top: 260px;
+                
+            }
+        }
+
+        @media (max-width: 480px) {
+            .navbar a {
+                font-size: calc(10px + 1.5vw); /* Further reduce font size on smaller screens */
+                padding: 10px 10px; /* Further reduce padding on smaller screens */
+            }
+
+            .overlay-text {
+                font-size: calc(12px + 3vw); /* Smaller text size for very small screens */
+            }
+
+            .tech-text {
+                font-size: calc(14px + 3vw);
+                top: 50%; /* Smaller text size for very small screens */
+            }
+        }
+    </style>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<body>
+
+    <div class="navbar">
+        <a href="index.html" class="company-name">Alex Steven</a>
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="work.html">Work</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Robot under nav bar --> 
+    <div class="iframe-container">
+        <iframe src='https://my.spline.design/nexbotrobotcharacterconcept-36f3ee1592c52f45c0929ec159890ca5/' frameborder='0'></iframe>
+    </div>
+
+    <!-- Overlay Text -->
+    <div class="overlay-text">
+        <h1>
+            Hi, I'm <br>
+            <span class="orange">Alex</span>, a 21 <br>year old:<br>
+            <span class="rotating-text">Student.</span><span style="color: transparent;">
+                . </span>
+        </h1>
+    </div>
+
+    <!-- Technology Text -->
+    <div class="tech-text">
+        Let's see what<br>
+        <span class="orange">technology</span><br>
+        can do for you.
+    </div>
+
+    <script>
+        // JavaScript to rotate the text
+        const rotatingText = document.querySelector('.rotating-text');
+        const textOptions = ['Student.', 'Designer.', 'Hustler.', 'Traveler.', 'Sports fan.', 'Gamer.', 'Coder.'];
+        let index = 0;
+
+        function rotateText() {
+            index = (index + 1) % textOptions.length;
+            rotatingText.textContent = textOptions[index];
+        }
+
+        setInterval(rotateText, 2000); // Change every 2 seconds
+    </script>
+
+</body>
+</html>

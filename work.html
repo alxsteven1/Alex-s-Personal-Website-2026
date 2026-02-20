@@ -1,0 +1,203 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" type="x-icon" href="logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Experience - AS</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+
+        .navbar {
+            background-color: #ffffff;
+            overflow: hidden;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .navbar a {
+            float: left;
+            display: block;
+            color: #000000;
+            text-align: center;
+            padding: 25px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 21px;
+        }
+
+        .navbar a:hover {
+            background-color: #ffffff;
+            color: #FF3C00;
+        }
+
+        .navbar .company-name {
+            font-weight: bold;
+            font-size: 35px;
+            color: #FF3C00;
+        }
+
+        .navbar .company-name:hover {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .content {
+            padding: 100px 20px; /* Adjust padding for content under the navbar */
+            text-align: center;
+        }
+
+        /* Work experience grid layout */
+        .work {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 columns on desktop */
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .work .job {
+            border: 2px solid #FF3C00;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .work .job h2 {
+            color: #FF3C00;
+            margin-bottom: 5px;
+            transition: color 0.3s ease;
+        }
+
+        .work .job .date {
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        /* Responsive layout for tablets */
+        @media (max-width: 768px) {
+            .navbar .company-name {
+                display: none; /* Hide site name on mobile */
+            }
+
+            .navbar a {
+                font-size: calc(12px + 1vw); /* Adjust font size for navbar items */
+                padding: 15px 15px; /* Adjust padding */
+            }
+
+            .work {
+                grid-template-columns: 1fr; /* Switch to a single column layout */
+                gap: 20px;
+                padding: 10px;
+            }
+
+            .work .job {
+                padding: 15px; /* Adjust padding for smaller screens */
+            }
+        }
+
+        /* Further adjustments for very small screens */
+        @media (max-width: 480px) {
+            .navbar a {
+                font-size: calc(10px + 1.5vw); /* Further reduce font size on smaller screens */
+                padding: 10px 10px; /* Further reduce padding on smaller screens */
+            }
+
+            .work {
+                gap: 15px; /* Adjust the gap between items for very small screens */
+                padding: 5px; /* Further reduce padding */
+            }
+
+            .work .job {
+                padding: 10px; /* Further adjust padding for very small screens */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="index.html" class="company-name">Alex Steven</a>
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="work.html">Work</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="content">
+        <div class="work">
+            <div class="job" id="job1">
+                <h2>Wimbledon Championship Host</h2>
+                <p class="date">May 2024 - June 2024</p>
+                <p>I worked at the 2024 Wimbledon tennis tournament as a food runner and supply manager in the VIP Suites.</p>
+            </div>
+            <div class="job" id="job2">
+                <h2>Research Assistant at The Brand Surgeon, Johannesburg</h2>
+                <p class="date">November 2023 – February 2024</p>
+                <p>I worked as a recruiter for The Brand Surgeon research firm.</p>
+            </div>
+            <div class="job" id="job3">
+                <h2>Intern Commodities Trader (Mining Minerals), Zimbabwe</h2>
+                <p class="date">June 2023 - July 2023</p>
+                <p>I assisted with mining assessment and evaluation for ZimCo in Zimbabwe.</p>
+            </div>
+            <div class="job" id="job4">
+                <h2>Bartender/Waiter at Best Parties Ever, Crawley, UK</h2>
+                <p class="date">January 2022 – February 2023</p>
+                <p>I worked as a bartender and waiter for an event company in the UK.</p>
+            </div>
+            <div class="job" id="job5">
+                <h2>Warehouse Supervisor at Gamleys, Crawley UK</h2>
+                <p class="date">Dec 2022 - Jan 2023</p>
+                <p>I assisted with packing for the busy Christmas season at the world's oldest toy company.</p>
+            </div>
+            <div class="job">
+                <h1><strong style="color: grey;">More coming soon!</strong></h1>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function changeStyleAndRedirect(jobId, url) {
+            var job = document.getElementById(jobId);
+            job.style.backgroundColor = "#FF3C00";
+            job.style.color = "white";
+            var jobTitle = job.querySelector("h2");
+            jobTitle.style.color = "black";
+            window.location.href = url;
+        }
+
+        document.getElementById("job1").addEventListener("click", function() {
+            changeStyleAndRedirect("job1", "https://www.wimbledon.com/index.html");
+        });
+
+        document.getElementById("job2").addEventListener("click", function() {
+            changeStyleAndRedirect("job2", "https://thebrandsurgeon.co.za/");
+        });
+
+        document.getElementById("job3").addEventListener("click", function() {
+            changeStyleAndRedirect("job3", "https://www.zimco.co.za/");
+        });
+
+        document.getElementById("job4").addEventListener("click", function() {
+            changeStyleAndRedirect("job4", "https://www.bestpartiesever.com/");
+        });
+
+        document.getElementById("job5").addEventListener("click", function() {
+            changeStyleAndRedirect("job5", "https://www.gamleys.co.uk/");
+        });
+    </script>
+
+</body>
+</html>

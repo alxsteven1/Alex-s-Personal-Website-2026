@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" type="x-icon" href="logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills - AS</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+
+        .navbar {
+            background-color: #ffffff;
+            overflow: hidden;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .navbar a {
+            float: left;
+            display: block;
+            color: #000000;
+            text-align: center;
+            padding: 25px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 21px;
+        }
+
+        .navbar a:hover {
+            background-color: #ffffff;
+            color: #FF3C00;
+        }
+
+        .navbar .company-name {
+            font-weight: bold;
+            font-size: 35px;
+            color: #FF3C00;
+        }
+
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar .company-name {
+                display: none; /* Hide site name on mobile */
+            }
+
+            .navbar a {
+                font-size: calc(12px + 1vw); /* Adjust font size for navbar items */
+                padding: 15px 15px; /* Adjust padding */
+            }
+
+            .overlay-text {
+                font-size: calc(16px + 2vw);
+                top: 20%; /* Responsive text size */
+            }
+
+            
+
+            .tech-text {
+                font-size: calc(14px + 3vw);
+                top: 35%; /* Responsive text size */
+            }
+
+            .iframe-container{
+                top: 260px;
+                
+            }
+
+}
+
+@media (max-width: 480px) {
+    .navbar a {
+                font-size: calc(10px + 1.5vw); /* Further reduce font size on smaller screens */
+                padding: 10px 10px; /* Further reduce padding on smaller screens */
+            }
+
+            .overlay-text {
+                font-size: calc(12px + 3vw); /* Smaller text size for very small screens */
+            }
+
+            .tech-text {
+                font-size: calc(14px + 3vw);
+                top: 50%; /* Smaller text size for very small screens */
+            }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .content {
+            padding: 80px 20px; /* Space for navbar */
+            text-align: center;
+        }
+
+        .framer-embed {
+            box-sizing: border-box;
+            width: 100%;
+            height: min-content;
+            display: flex;
+            flex-direction: row;
+            justify-content: center; /* Center the iframe horizontally */
+            align-items: flex-start;
+            padding: 0px 288px 96px 136px;
+            overflow: visible;
+            align-content: flex-start;
+            flex-wrap: nowrap;
+            position: absolute; /* Use relative instead of absolute to fit within the document flow */
+            border-radius: 0px;
+        }
+
+        html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+.content {
+    padding-top: 80px; /* Space for navbar */
+    height: calc(100% - 80px); /* Full height minus the navbar height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.framer-embed {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+}
+
+.framer-embed iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+        
+
+        
+
+        .navbar .company-name:hover {
+            background-color: #ffffff;
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="index.html" class="company-name">Alex Steven</a>
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="work.html">Work</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="content">
+        <div class="framer-embed">
+            <iframe src='https://my.spline.design/portfoliobubbletemplatecopy-f2350e324d29abd64a3bc0cf46f203f4/' frameborder='0' width='100%' height='100%'></iframe>
+        </div>
+    </div>
+    
+
+    
+
+    
+
+</body>
+</html>
